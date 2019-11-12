@@ -1,6 +1,4 @@
-# 
-***
-Titulo
+# Titulo
 
 * descr. breve
 
