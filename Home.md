@@ -20,6 +20,12 @@ Tambien sirve para consultar el volumen total que fue reciclado, ya que esto sir
   <img alt="package diagram" src="https://github.com/jcoppis/PuntoLimpio/blob/master/diagrams/sequence%20diagram.jpg">
 </p>
 
+En el diagrama de secuencia se muestra la creación de un reporte. Esto implica que se pase por parametro al controlador de Reporte: cantidad (de items) y IDs de **Usuario**, **Item** y **PuntoRecolección**.
+
+ReporteDAO es el encargado de darle el respectivo *ID* a UsuarioDAO, ItemDAO y PuntoRecolecciónDAO para que busquen la instancia correspondiente y la retornen para luego poder persistir el Reporte.
+
+Con esas instancias (*Si no hubo alguna con error*) más una fecha, que se crea al momento de persistir el reporte, se realiza la persistencia del reporte y se retorna una código 201 indicando que la transacción se realizó con éxito. De lo contrario el código de respueta será 404 indicando que hubo uno o varios errores al buscar el usuario, item y/o punto de recolección.
+
 * Diagrama de paquetes
 <p align="center">
   <img alt="package diagram" src="https://github.com/jcoppis/PuntoLimpio/blob/master/diagrams/package%20diagram.jpg">
