@@ -2,7 +2,7 @@
 
 * Cálculos para determinar el punto mas cercano: Este método es utilizado tanto por *puntoRecoleccionDAO* así como también *itinerarioDAO*. 
 
-En *puntoRecoleccionDao* se utiliza para determinar cual es el mas cercano hasta un usuario dado. En cambio en *itinerarioDao* se calcula el lugar de reciclaje mas próximo a la hora de generar el itinerario de un camión desde el punto de recolección hasta el lugar de reciclaje. 
+    En *puntoRecoleccionDao* se utiliza para determinar cual es el mas cercano hasta un usuario dado. En cambio en *itinerarioDao* se calcula el lugar de reciclaje mas próximo a la hora de generar el itinerario de un camión desde el punto de recolección hasta el lugar de reciclaje. 
 
 
 * Porqué de las relaciones unidireccionales desde las tablas intermedias a las extramas (ej.: Reporte--ManyToOne-->Usuario).
