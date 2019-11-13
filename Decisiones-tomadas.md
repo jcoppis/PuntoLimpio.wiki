@@ -19,7 +19,7 @@
 
      Decidimos que la tabla ítem posea la lista de reciclables para todos los lugares de recolección como así también los puntos de recolección.    
 
-* Tabla *itinerario* 
+* Tabla *itinerario*.
 
      Cuando alguien en el sistema agrega un ítem en el reporte, éste llama al servicio externo de camiones pidiendo sus horarios. El reporte verifica contra el Punto de recolección que haya pasado su capacidad y de ser así, se genera el itinerario correspondiente para que el camión pase por el punto de recolección en una fecha determinada.
 
@@ -33,7 +33,11 @@
 Cuando pasa un camión a recolectar los items por el/los puntos de recolección para llevarlos al lugar de reciclaje, los items dentro de la tabla *Reporte* son marcados con el atributo reciclado (true) para saber que no están mas en el punto de recolección, pero si para ver en el historial.
 
 
-* Utilizacion de Postman.
+* Nacionaliza de Postman.
 
-   Usamos esta herramienta para verificar el correcto funcionamiento de la aplicación 'pegandole' a la API.
+   Usamos esta herramienta para verificar el correcto funcionamiento de la aplicación 'pegandole' a los endpoints correspondientes de la API.
 
+
+* Persistencia de datos.
+
+    Como base de datos elegimos MySQL ya que era la que proveía un proyecto ejemplo proporcionado por la cátedra, el cual nos sirvió de guía para el desarrollo de la app.
