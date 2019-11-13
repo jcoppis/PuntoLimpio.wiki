@@ -30,6 +30,7 @@ Con esas instancias (*Si no hubo alguna con error*) más una fecha, que se crea 
 <p align="center">
   <img alt="package diagram" src="https://github.com/jcoppis/PuntoLimpio/blob/master/diagrams/package%20diagram.jpg">
 </p>
+
 En el diagrama de paquetes se observa como dividimos el proyecto y de que forma interactuan entre si.
 Dentro de la carpeta *src* separamos las clases en *puntolimpio*, *DAOs*, *Controllers* y *Models* para tener una correcta división de los objetos.
 Por otra parte creamos la carpeta test donde desarrollamos los mismos utilizando la librería *JUnit*.
