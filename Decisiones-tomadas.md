@@ -1,0 +1,1 @@
+aca van las deciciones que tomamos durante la implementacion del proyecto.
