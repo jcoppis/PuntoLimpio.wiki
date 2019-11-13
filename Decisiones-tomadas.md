@@ -10,7 +10,30 @@
      Decidimos no implementar relaciones bidireccionales y solo desde las tablas intermedias (*reporte-->usuario*, *reporte-->ítem*, *reporte-->puntoRecoleccion*) por que generaban errores en tiempo de ejecución y por que las consultas son generadas sobre dichas tablas intermedias.
 
 
-*Uso de Derby como DB local para los test, la tabla *Item* tiene la lista de items reciclables para los puntos de recoleccion y lugares de reciclaje, tabla *itinerario* [Javito], separacion de paquetes segun nombre de calse y cambio de ultimo momento a paquetes por tipo)
-Cuando pasa un camion a recolectar los items por el/los puntos de recoleccion para llevarlos al lugar de reciclaje, los items dentro de la tabla *Reporte* son marcados con el atributo reciclado (true) para saber que no estan mas en el punto de recoleccion, pero si para ver en el historial.
+* Uso de Derby como DB local para los test.
 
-Tabla Itinerario: cuando aluien en el sistema agrega un item en el reporte, este llama al servicio externo de camiones pidiendo sus horarios. Este verifica contra el Punto de recol. que haya pasado su capacidad y de ser asi, se genera el itinetrario correspondiente para que el camion pase por el PR en una fecha determinada.
+    Utilizamos Derby para generar una base de datos local con la cual poder correr los tests necesarios para el proyecto y que no queden inconsistencias en la misma.
+
+
+* La tabla *Item* posee la lista de ítems reciclables para los puntos de recolección y lugares de reciclaje.
+
+     Decidimos que la tabla ítem posea la lista de reciclables para todos los lugares de recolección como así también los puntos de recolección.    
+
+* Tabla *itinerario* 
+
+     Cuando alguien en el sistema agrega un ítem en el reporte, éste llama al servicio externo de camiones pidiendo sus horarios. El reporte verifica contra el Punto de recolección que haya pasado su capacidad y de ser así, se genera el itinerario correspondiente para que el camión pase por el punto de recolección en una fecha determinada.
+
+
+* División de paquetes según nombre de clase y cambio de ultimo momento a paquetes por tipo.
+
+    Como primer diseño habíamos implementado una clasificación de clases en paquetes por objeto, es decir, cada paquete con el DAO, el controller y el modelo de cada uno. Luego nos dimos cuenta que siguiendo las buenas practicas aprendidas en la carrera era mas conveniente dividir por tipo (*controller*, *DAO*, *model*).
+
+
+* Historial de lugar de reciclaje.
+Cuando pasa un camión a recolectar los items por el/los puntos de recolección para llevarlos al lugar de reciclaje, los items dentro de la tabla *Reporte* son marcados con el atributo reciclado (true) para saber que no están mas en el punto de recolección, pero si para ver en el historial.
+
+
+* Utilizacion de Postman.
+
+   Usamos esta herramienta para verificar el correcto funcionamiento de la aplicación 'pegandole' a la API.
+
