@@ -35,4 +35,4 @@ En el diagrama de paquetes se observa como dividimos el proyecto y de que forma 
 Dentro de la carpeta *src* separamos las clases en *puntolimpio*, *DAOs*, *Controllers* y *Models* para tener una correcta división de los objetos.
 Por otra parte creamos la carpeta test donde desarrollamos los mismos utilizando la librería *JUnit*.
 
-El paquete *puntolimpio* posee las clases *EMF(Entity Manager Facory)* el cual es es el conector entre el dao y la bbdd, la interface *DAO* y la clase *implDAO* que es la clase base de la cual extienden las demás del package *DAOs*.
+El paquete *puntolimpio* posee las clases *EMF(Entity Manager Facory)*, la interface *DAO* y la clase *implDAO* que implementa la interface mencionada y es la clase base de la cual extienden las demás del package *DAOs*.
