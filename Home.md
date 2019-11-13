@@ -5,7 +5,7 @@ Además tiene estadisticas del usuario como los todos los items reciclados, volu
 
 * [Link](https://drive.google.com/file/d/1QPK8AgvQ_2qZds_yrtlfQUEitfCzBwt0/view) a la descripcion completa del proyecto.
 
-* <p align="center">
+<p align="center">
   <img alt="DER PL" src="https://github.com/jcoppis/PuntoLimpio/blob/dev/diagrams/PuntoLimpio-DER.png">
 </p>
 * Diagrama de secuencia
