@@ -4,10 +4,16 @@
 Además tiene estadisticas del usuario, como todos los items reciclados, volumen por fecha y/o total.
 
 * [Link](https://drive.google.com/file/d/1QPK8AgvQ_2qZds_yrtlfQUEitfCzBwt0/view) a la descripcion completa del proyecto.
-
+* Diagrama de entidad relación
 <p align="center">
   <img alt="DER PL" src="https://github.com/jcoppis/PuntoLimpio/blob/master/diagrams/PuntoLimpio-DER.png">
 </p>
+
+Como se puede ver en la imagen la tabla **Reporte** está relacionada con **Usuario**, **Item** y **PuntoRecoleccion** para que el usuario ingrese items en un punto de recolección y despúes consultar los distintos reportes que se pueden apreciar sobre el usuario y los items reciclados.
+
+En la tabla **Historial** se puede apreciar la relación hacia las tablas **LugarReciclaje** y **Reporte**. Esto se debe a que al consultar el historial de un lugar de reciclaje se tengan los datos del usuario con sus item reciclados, además del punto de recolección de donde fueron recolecctados y por supuesto el lugar de reciclaje donde fueron reciclados.
+
+Tambien sirve para consultar el volumen total que fue reciclado, ya que esto sirve para saber la ayuda brindada a las ONGs a las que se les brindó el material reciclado para su re utilización.
 
 * Diagrama de secuencia
 <p align="center">
