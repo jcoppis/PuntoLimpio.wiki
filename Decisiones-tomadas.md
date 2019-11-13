@@ -5,8 +5,9 @@
     En *puntoRecoleccionDao* se utiliza para determinar cual es el mas cercano hasta un usuario dado. En cambio en *itinerarioDao* se calcula el lugar de reciclaje mas próximo a la hora de generar el itinerario de un camión desde el punto de recolección hasta el lugar de reciclaje. 
 
 
-* Porqué de las relaciones unidireccionales desde las tablas intermedias a las extramas (ej.: Reporte--ManyToOne-->Usuario).
+* Porqué de las relaciones unidireccionales desde las tablas intermedias a las extremas (ej.: Reporte--ManyToOne-->Usuario).
 
+     Decidimos no implementar relaciones bidireccionales y solo desde las tablas intermedias (*reporte-->usuario*, *reporte-->ítem*, *reporte-->puntoRecoleccion*) por que generaban errores en tiempo de ejecución y por que las consultas son generadas sobre dichas tablas intermedias.
 
 
 *Uso de Derby como DB local para los test, la tabla *Item* tiene la lista de items reciclables para los puntos de recoleccion y lugares de reciclaje, tabla *itinerario* [Javito], separacion de paquetes segun nombre de calse y cambio de ultimo momento a paquetes por tipo)
