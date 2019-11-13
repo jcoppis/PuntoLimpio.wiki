@@ -1,6 +1,6 @@
 ## Decisiones tomadas
 
-* calculos para determinar el punto de recoleccion mas cercano de usuario
+* calculos para determinar el punto de recoleccion mas cercano de usuario.
     y tambien usado para generar el itinerario del camion desde el punto de recoleccion al lugar de reciclaje
 
 
