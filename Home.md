@@ -8,6 +8,7 @@ Además tiene estadisticas del usuario como los todos los items reciclados, volu
 <p align="center">
   <img alt="DER PL" src="https://github.com/jcoppis/PuntoLimpio/blob/dev/diagrams/PuntoLimpio-DER.png">
 </p>
+
 * Diagrama de secuencia
 decisiones tomadas (calculos para determinar el punto de recoleccion mas cercano de usuario, el porqué de las relaciones unidireccionales desde las tablas intermedias a las extramas (ej.: Reporte--ManyToOne-->Usuario), uso de Derby como DB local para los test, la tabla *Item* tiene la lista de items reciclables para los puntos de recoleccion y lugares de reciclaje, tabla *itinerario* [Javito], separacion de paquetes segun nombre de calse y cambio de ultimo momento a paquetes por tipo)
 Cuando pasa un camion a recolectar los items por el/los puntos de recoleccion para llevarlos al lugar de reciclaje, los items dentro de la tabla *Reporte* son marcados con el atributo reciclado (true) para saber que no estan mas en el punto de recoleccion, pero si para ver en el historial.
