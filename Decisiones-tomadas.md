@@ -33,12 +33,13 @@
 
 
 * Historial de lugar de reciclaje.
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Cuando pasa un camión a recolectar los items por el/los puntos de recolección para llevarlos al lugar de reciclaje, los items dentro de la tabla *Reporte* son marcados con el atributo reciclado (true) para saber que no están mas en el punto de recolección, pero si para ver en el historial.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Cuando pasa un camión a recolectar los items por el/los puntos de recolección para llevarlos al lugar de reciclaje, los items dentro de la tabla *Reporte* son marcados como reciclado (reciclado = true) para saber que no están mas en el punto de recolección, pero si para ver en el historial.
 
 
-* Nacionaliza de Postman.
+* Postman.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Usamos esta herramienta para verificar el correcto funcionamiento de la aplicación 'pegandole' a los endpoints correspondientes de la API.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Usamos esta herramienta para verificar el correcto funcionamiento de la aplicación 'pegandole' a los diferentes endpoints de la API ya que no contamos con una vista (web page).
 
 
 * Persistencia de datos.
