@@ -4,3 +4,5 @@
 Además tiene estadisticas del usuario, como todos los items reciclados, volumen por fecha y/o total.
 
 * [Link](https://drive.google.com/file/d/1QPK8AgvQ_2qZds_yrtlfQUEitfCzBwt0/view) a la descripcion completa del proyecto.
+
+* [Decisiones Tomadas](https://github.com/jcoppis/PuntoLimpio/wiki/Decisiones-tomadas) durante la implementación  del proyecto.
