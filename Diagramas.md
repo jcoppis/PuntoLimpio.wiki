@@ -26,7 +26,7 @@ Con esas instancias (*Si no hubo alguna con error*) más una fecha, que se crea 
 </p>
 
 En el diagrama de paquetes se observa como dividimos el proyecto y de que forma interactuan entre si.
-Dentro de la carpeta *src* separamos las clases en *puntolimpio*, *DAOs*, *Controllers* y *Models* para tener una correcta división de los objetos.
+Dentro de la carpeta *src* separamos los archivos dentro de los paquetes *puntolimpio*, *dao*, *Controllers* y *Models* para tener una correcta división de los objetos.
 Por otra parte creamos la carpeta test donde desarrollamos los mismos utilizando la librería *JUnit*.
 
-El paquete *puntolimpio* posee las clases *EMF(Entity Manager Facory)*, la interface *DAO* y la clase *implDAO* que implementa la interface mencionada y es la clase base de la cual extienden las demás del package *DAOs*.
+El paquete *puntolimpio* posee las clases *EMF(Entity Manager Factory)*, la interface *DAO* y la clase *implDAO* que implementa la interface mencionada y es la clase base de la cual extienden las demás DAO (UsuarioDAO, ItemDAO,etc...).
