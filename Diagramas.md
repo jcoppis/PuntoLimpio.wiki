@@ -1,5 +1,6 @@
-* Diagrama de entidad relación
 [<- Home](https://github.com/jcoppis/PuntoLimpio/wiki/Home)
+
+* Diagrama de entidad relación
 
 <p align="center">
   <img alt="DER PL" src="https://github.com/jcoppis/PuntoLimpio/blob/master/diagrams/PuntoLimpio-DER.png">
