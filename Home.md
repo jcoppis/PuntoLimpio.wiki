@@ -5,4 +5,6 @@ Además tiene estadisticas del usuario, como todos los items reciclados, volumen
 
 * [Link](https://drive.google.com/file/d/1QPK8AgvQ_2qZds_yrtlfQUEitfCzBwt0/view) a la descripcion completa del proyecto.
 
+* [Diagramas](https://github.com/jcoppis/PuntoLimpio/wiki/Diagramas) explicando la arquitectura.
+
 * [Decisiones Tomadas](https://github.com/jcoppis/PuntoLimpio/wiki/Decisiones-tomadas) durante la implementación  del proyecto.
