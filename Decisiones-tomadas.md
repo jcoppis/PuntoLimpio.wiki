@@ -29,7 +29,7 @@
 
 * División de paquetes según nombre de clase y cambio de ultimo momento a paquetes por tipo.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Como primer diseño habíamos implementado una clasificación de clases en paquetes por objeto, es decir, cada paquete con el DAO, el controller y el modelo de cada uno. Luego nos dimos cuenta que siguiendo las buenas practicas aprendidas en la carrera era mas conveniente dividir por tipo (*controller*, *DAO*, *model*).
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Como primer diseño habíamos implementado una clasificación de paquetes por grupo de clases. Es decir, cada paquete con el DAO, el controller y el modelo de cada uno (Ej.: *Paquete usuario*: Usuario, UsuarioDAO y UsuarioController). Luego nos dimos cuenta que siguiendo las buenas practicas aprendidas en la carrera era mas conveniente dividir por tipo (ej.: paquete *controller*, *DAO*, *model* y *puntolimpio*).
 
 
 * Historial de lugar de reciclaje.
