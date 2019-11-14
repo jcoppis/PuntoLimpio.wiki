@@ -5,21 +5,24 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;En **PuntoRecoleccionDAO** se utiliza para determinar cual de todos los puntos de reolección es el más cercano a un usuario dado. En cambio en **ItinerarioDAO**, es para calcular el lugar de reciclaje mas próximo a un punto de recolección a la hora de generar el itinerario de un camión y poder llevar los items a reciclar al lugar más cercano. 
 
+
 * El porqué de las relaciones unidireccionales desde las tablas intermedias a las extremas (ej.: Reporte--ManyToOne-->Usuario).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Decidimos no implementar relaciones bidireccionales y solo desde las tablas intermedias (*reporte-->usuario*, *reporte-->ítem*, *reporte-->puntoRecoleccion*) por que generaban errores en tiempo de ejecución y por que las consultas son generadas sobre dichas tablas intermedias.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Decidimos no implementar relaciones bidireccionales, solo desde las tablas intermedias (*reporte-->usuario*, *reporte-->ítem*, *reporte-->puntoRecoleccion*) por que generaban errores en tiempo de ejecución y por que las consultas que involucran multiples clases son generadas sobre dichas tablas intermedias.
 
 
 * Uso de Derby como DB local para los test.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Utilizamos Derby para generar una base de datos local con la cual poder correr los tests necesarios para el proyecto y que no queden inconsistencias en la misma.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Utilizamos Derby para generar una base de datos local con la cual poder correr los tests necesarios para el proyecto y que no queden inconsistencias en la misma. Además, cada vez que se corren los test la base se genera de nuevo previendo que haya quedado basura de una ejecución de tests anterior.
 
 
-* La tabla *Item* posee la lista de ítems reciclables para los puntos de recolección y lugares de reciclaje.
+* La tabla **Item** posee la lista de ítems reciclables para los puntos de recolección y lugares de reciclaje.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Decidimos que la tabla ítem posea la lista de reciclables para todos los lugares de recolección como así también los puntos de recolección.    
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Interpretamos que la tabla ítem posee la lista de reciclables para todos los lugares de recolección como así también los puntos de recolección.
 
-* Tabla *itinerario*.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tuvimos en consideración que los puntos de recolección podían tener distintas listas de items reciclables, pero para ello habría que hacer una tabla relacionando **Item** y **PuntoRecoleccion**. Descartamos la idea ya que nos pareció más natural tener una lista única como se explicó más arriba.
+
+* Tabla **Itinerario**.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Cuando alguien en el sistema agrega un ítem en el reporte, éste llama al servicio externo de camiones pidiendo sus horarios. El reporte verifica contra el Punto de recolección que haya pasado su capacidad y de ser así, se genera el itinerario correspondiente para que el camión pase por el punto de recolección en una fecha determinada.
 
