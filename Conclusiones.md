@@ -2,7 +2,7 @@
 
 [<- Home](https://github.com/jcoppis/PuntoLimpio/wiki/Home)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;El TP Especial fue de útil ayuda para poder aplicar lo aprendido no solo en la catedra de Arquitectura Web sino que tambien lo de Tecnicas de documentación y valicadión (tests).
+El TP Especial fue de útil ayuda para poder aplicar lo aprendido no solo en la catedra de Arquitectura Web sino que tambien lo de Tecnicas de documentación y validadión (tests).
 Aprendimos sobre arquitectura de software REST, como implementarla en JAVA con Apache TOMCAT para conectar los servlets con los servicios del sistema de *Puntos Limpios*.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A pesar que tuvimos muchos errores (ej: config base de datos, Apache TOMCAT dependency unbound, usar la misma BD para test, los id generados por hibernate al momento de persistir), pudimos encontrar soluciones y saber que error/es eran por la experiencia adquirida. 
