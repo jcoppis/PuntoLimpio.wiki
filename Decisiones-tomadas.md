@@ -1,7 +1,7 @@
 ## Decisiones tomadas
 [<- Home](https://github.com/jcoppis/PuntoLimpio/wiki/Home)
 
-* Cálculos para determinar el punto mas cercano: Este método es utilizado tanto por **PuntoRecoleccionDAO** así como también **ItinerarioDAO**. 
+### Cálculos para determinar el punto mas cercano: Este método es utilizado tanto por **PuntoRecoleccionDAO** así como también **ItinerarioDAO**. 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;En **PuntoRecoleccionDAO** se utiliza para determinar cual de todos los puntos de reolección es el más cercano a un usuario dado. En cambio en **ItinerarioDAO**, es para calcular el lugar de reciclaje mas próximo a un punto de recolección a la hora de generar el itinerario de un camión y poder llevar los items a reciclar al lugar más cercano. 
 
