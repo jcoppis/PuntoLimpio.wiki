@@ -8,3 +8,5 @@ Además tiene estadisticas del usuario, como todos los items reciclados, volumen
 * [Diagramas](https://github.com/jcoppis/PuntoLimpio/wiki/Diagramas) explicando la arquitectura.
 
 * [Decisiones Tomadas](https://github.com/jcoppis/PuntoLimpio/wiki/Decisiones-tomadas) durante la implementación  del proyecto.
+
+* [Link](https://github.com/jcoppis/ListUserItems) al microservicio realizado con SpringBoot para obtener los items de un usuario
