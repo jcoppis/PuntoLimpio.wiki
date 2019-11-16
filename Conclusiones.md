@@ -1,4 +1,4 @@
-# Conclusiones del desarrollo y consideraciones.
+## Conclusiones del desarrollo y consideraciones.
 
 [<- Home](https://github.com/jcoppis/PuntoLimpio/wiki/Home)
 
