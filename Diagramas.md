@@ -1,6 +1,6 @@
 [<- Home](https://github.com/jcoppis/PuntoLimpio/wiki/Home)
 
-* Diagrama de entidad relación
+### Diagrama de entidad relación
 
 <p align="center">
   <img alt="DER PL" src="https://github.com/jcoppis/PuntoLimpio/blob/master/diagrams/PuntoLimpio-DER.png">
@@ -12,7 +12,7 @@ En la tabla **Historial** se puede apreciar la relación hacia las tablas **Luga
 
 Tambien sirve para consultar el volumen total que fue reciclado, ya que esto sirve para saber la ayuda brindada a las ONGs a las que se les brindó el material reciclado para su re utilización.
 
-* Diagrama de secuencia
+### Diagrama de secuencia
 <p align="center">
   <img alt="package diagram" src="https://github.com/jcoppis/PuntoLimpio/blob/master/diagrams/sequence%20diagram.jpg">
 </p>
@@ -23,7 +23,7 @@ ReporteDAO es el encargado de darle el respectivo *ID* a UsuarioDAO, ItemDAO y P
 
 Con esas instancias (*Si no hubo alguna con error*) más una fecha, que se crea al momento de persistir el reporte, se realiza la persistencia del reporte y se retorna una código 201 indicando que la transacción se realizó con éxito. De lo contrario el código de respueta será 404 indicando que hubo uno o varios errores al buscar el usuario, item y/o punto de recolección.
 
-* Diagrama de paquetes
+### Diagrama de paquetes
 <p align="center">
   <img alt="package diagram" src="https://github.com/jcoppis/PuntoLimpio/blob/master/diagrams/package%20diagram.jpg">
 </p>
