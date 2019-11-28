@@ -1,6 +1,6 @@
 ## Conclusiones del desarrollo y consideraciones
 
-[<- Home](https://github.com/jcoppis/PuntoLimpio/wiki/Home)
+**[Volver al Home](https://github.com/jcoppis/PuntoLimpio/wiki/Home)**
 
 El TP Especial fue de útil ayuda para poder aplicar lo aprendido no solo en la catedra de Arquitectura Web sino que tambien lo de Tecnicas de documentación y validadión (tests).
 Aprendimos sobre arquitectura de software REST, como implementarla en JAVA con Apache TOMCAT para conectar los servlets con los servicios del sistema de *Puntos Limpios*.
@@ -12,3 +12,5 @@ La configuración de la arquitectura fue muy tediosa por la cantidad de errores,
 Consideramos que hubiese servido un servicio de autentificaión para los usuarios, ya que sino cualquiera puede ver las estadísticas de otro e incluso guardar, borrar y/o modificar items.
 
 Para incentivar a los usuarios a reciclar creemos conveniente hacer un ranking de top usuarios por volumen de lo que recolectaron con premios mensuales y/o anuales.
+
+**[Volver al Home](https://github.com/jcoppis/PuntoLimpio/wiki/Home)**
