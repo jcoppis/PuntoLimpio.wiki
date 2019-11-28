@@ -48,4 +48,4 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Como base de datos elegimos MySQL ya que era la que proveía un proyecto ejemplo proporcionado por la cátedra, el cual nos sirvió de guía para el desarrollo de la app.
 
-[Volver al Home](https://github.com/jcoppis/PuntoLimpio/wiki/Home)
+**[Volver al Home](https://github.com/jcoppis/PuntoLimpio/wiki/Home)**
