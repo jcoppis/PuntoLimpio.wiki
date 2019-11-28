@@ -1,4 +1,4 @@
-[<- Home](https://github.com/jcoppis/PuntoLimpio/wiki/Home)
+**[Volver al Home](https://github.com/jcoppis/PuntoLimpio/wiki/Home)**
 
 ### Diagrama de entidad relación
 
@@ -33,3 +33,5 @@ Dentro de la carpeta *src* separamos los archivos dentro de los paquetes *puntol
 Por otra parte creamos la carpeta test donde desarrollamos los mismos utilizando la librería *JUnit*.
 
 El paquete *puntolimpio* posee las clases *EMF(Entity Manager Factory)*, la interface *DAO* y la clase *implDAO* que implementa la interface mencionada y es la clase base de la cual extienden las demás DAO (UsuarioDAO, ItemDAO,etc...).
+
+**[Volver al Home](https://github.com/jcoppis/PuntoLimpio/wiki/Home)**
