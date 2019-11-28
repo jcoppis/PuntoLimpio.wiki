@@ -41,7 +41,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Usamos estas herramientas para verificar el correcto funcionamiento de la aplicación 'pegandole' a los diferentes endpoints de la API ya que no contamos con una vista (web page).
 
-    Pueden encontrar ejemplos de consultas a los endpoints aquí
++ Pueden encontrar ejemplos de consultas a los endpoints [aquí](https://github.com/jcoppis/PuntoLimpio/blob/dev/consultas.txt)
 
 
 ### Persistencia de datos
