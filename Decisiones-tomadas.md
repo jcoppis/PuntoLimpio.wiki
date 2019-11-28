@@ -1,5 +1,5 @@
 ## Decisiones tomadas
-[Volver al Home](https://github.com/jcoppis/PuntoLimpio/wiki/Home)
+**[Volver al Home](https://github.com/jcoppis/PuntoLimpio/wiki/Home)**
 
 ### Cálculos para determinar el punto mas cercano: Este método es utilizado tanto por **PuntoRecoleccionDAO** así como también **ItinerarioDAO**
 
